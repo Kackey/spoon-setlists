@@ -1,0 +1,231 @@
+{
+  "schema": "spoon-cast-jump/1",
+  "name": "25-san (Spoon) LIVE setlists — trial",
+  "casts": {
+    "7059213": {
+      "title": "2026-11-25 いい25の日 弾き語りLIVE",
+      "songs": [
+        {
+          "title": "明日への手紙",
+          "artist": "手嶌葵",
+          "start": "0:09:13",
+          "end": "0:16:42"
+        },
+        {
+          "title": "奏（かなで）",
+          "artist": "スキマスイッチ",
+          "start": "0:17:17",
+          "end": "0:22:53"
+        },
+        {
+          "title": "楓",
+          "artist": "スピッツ",
+          "start": "0:22:58",
+          "end": "0:29:10"
+        },
+        {
+          "title": "瞳をとじて",
+          "artist": "平井堅",
+          "start": "0:34:25",
+          "end": "0:41:27"
+        },
+        {
+          "title": "糸",
+          "artist": "中島みゆき",
+          "start": "0:42:38",
+          "end": "0:47:13"
+        },
+        {
+          "title": "月が綺麗",
+          "artist": "岩見拓馬",
+          "start": "0:48:56",
+          "end": "0:53:14"
+        },
+        {
+          "title": "三日月",
+          "artist": "絢香",
+          "start": "0:53:41",
+          "end": "0:58:50"
+        },
+        {
+          "title": "月光",
+          "artist": "鬼束ちひろ",
+          "start": "0:59:36",
+          "end": "1:04:44"
+        },
+        {
+          "title": "OH MY LITTLE GIRL",
+          "artist": "尾崎豊",
+          "start": "1:08:58",
+          "end": "1:13:47"
+        },
+        {
+          "title": "366日",
+          "artist": "HY",
+          "start": "1:15:05",
+          "end": "1:21:18"
+        },
+        {
+          "title": "若者のすべて",
+          "artist": "フジファブリック",
+          "start": "1:23:41",
+          "end": "1:29:09"
+        },
+        {
+          "title": "one more time, one more chance",
+          "artist": "山崎まさよし",
+          "start": "1:31:43",
+          "end": "1:39:13"
+        },
+        {
+          "title": "Everything",
+          "artist": "MISIA",
+          "start": "1:44:24",
+          "end": "1:52:04"
+        },
+        {
+          "title": "僕が死のうと思ったのは",
+          "artist": "中島美嘉",
+          "start": "1:52:20",
+          "end": "1:59:06"
+        },
+        {
+          "title": "（朗読のみ）忘れてください",
+          "artist": "ヨルシカ",
+          "start": "2:19:13",
+          "end": "2:22:40"
+        },
+        {
+          "title": "忘れてください",
+          "artist": "ヨルシカ",
+          "start": "2:22:42",
+          "end": "2:27:57"
+        }
+      ]
+    },
+    "7082989": {
+      "title": "2026-12-17 昼 ヨルシカ縛り",
+      "songs": [
+        {
+          "title": "盗作",
+          "artist": "ヨルシカ",
+          "start": "0:14:33",
+          "end": "0:19:34",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "花人局",
+          "artist": "ヨルシカ",
+          "start": "0:27:23",
+          "end": "0:33:45",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "藍二乗",
+          "artist": "ヨルシカ",
+          "start": "0:46:25",
+          "end": "0:51:19",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "言って。",
+          "artist": "ヨルシカ",
+          "start": "0:56:19",
+          "end": "1:00:33",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "爆弾魔",
+          "artist": "ヨルシカ",
+          "start": "1:10:40",
+          "end": "1:15:42",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "雲を抜け風下へ私だけ",
+          "artist": "ヨルシカ",
+          "start": "1:21:00",
+          "end": "1:24:57",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "レプリカント",
+          "artist": "ヨルシカ",
+          "start": "1:26:22",
+          "end": "1:29:55",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "花に亡霊",
+          "artist": "ヨルシカ",
+          "start": "1:36:56",
+          "end": "1:42:05",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "風を食む",
+          "artist": "ヨルシカ",
+          "start": "1:48:17",
+          "end": "1:53:08",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "都落ち",
+          "artist": "ヨルシカ",
+          "start": "1:54:47",
+          "end": "2:00:25",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "ルバート",
+          "artist": "ヨルシカ",
+          "start": "2:03:33",
+          "end": "2:08:13",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "晴る",
+          "artist": "ヨルシカ",
+          "start": "2:10:43",
+          "end": "2:16:21",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "憂一乗",
+          "artist": "ヨルシカ",
+          "start": "2:24:12",
+          "end": "2:29:56",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "アルジャーノン",
+          "artist": "ヨルシカ",
+          "start": "2:33:58",
+          "end": "2:38:53",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "思想犯",
+          "artist": "ヨルシカ",
+          "start": "2:42:21",
+          "end": "2:47:34",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "（朗読のみ）忘れてください",
+          "artist": "ヨルシカ",
+          "start": "3:04:58",
+          "end": "3:07:51",
+          "note": "推定 / estimated"
+        },
+        {
+          "title": "忘れてください",
+          "artist": "ヨルシカ",
+          "start": "3:07:53",
+          "end": "3:11:57",
+          "note": "推定 / estimated"
+        }
+      ]
+    }
+  }
+}
